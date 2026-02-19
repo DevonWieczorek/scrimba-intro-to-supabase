@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Testing
+coverage/
+*.lcov
+.nyc_output
+.jest/
+
+# Production
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.log
+.eslintcache
+*.tsbuildinfo
+
+# Optional: Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Optional: OS generated files
+Thumbs.db
+ehthumbs.db
